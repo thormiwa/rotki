@@ -9,6 +9,8 @@ from rotkehlchen.args import app_args
 from rotkehlchen.logging import TRACE, RotkehlchenLogsAdapter, add_logging_level, configure_logging
 from rotkehlchen.rotkehlchen import Rotkehlchen
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 log = RotkehlchenLogsAdapter(logger)
 

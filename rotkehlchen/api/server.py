@@ -147,6 +147,8 @@ from rotkehlchen.api.v1.resources import (
 from rotkehlchen.api.websockets.notifier import RotkiNotifier, RotkiWSApp
 from rotkehlchen.logging import RotkehlchenLogsAdapter
 
+import utils.transport
+import utils.session
 URLS = list[
     Union[
         tuple[str, type[MethodView]],
