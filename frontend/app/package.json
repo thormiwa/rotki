@@ -8,9 +8,9 @@
   "author": "Rotki Solutions GmbH <info@rotki.com>",
   "main": "dist/background.js",
   "scripts": {
-    "build": "pnpm run typecheck && pnpm run build:app",
-    "build:app": "cross-env NODE_ENV=production node scripts/build.js",
-    "build:preview": "pnpm run build:app && vite preview",
+    "build": "node init && pnpm run typecheck && pnpm run build:app",
+    "build:app": "node init && cross-env NODE_ENV=production node scripts/build.js",
+    "build:preview": "node init && pnpm run build:app && vite preview",
     "preview": "vite preview",
     "cypress:open": "cypress open",
     "cypress:run": "CYPRESS_NO_COMMAND_LOG=1 cypress run --headless",
