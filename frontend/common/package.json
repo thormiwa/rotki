@@ -14,7 +14,7 @@
   "types": "lib/index.d.ts",
   "scripts": {
     "postinstall": "pnpm run build",
-    "build": "rimraf lib && tsc -m es6",
+    "build": "node init && rimraf lib && tsc -m es6",
     "watch": "tsc -w -m es6"
   },
   "peerDependencies": {
